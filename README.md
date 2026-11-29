@@ -2,6 +2,9 @@
 
 Інтерактивний навчальний вебзастосунок українською мовою про **Prompt Engineering**, **Context Engineering** та **Harness Engineering**.
 
+- **Онлайн-версія (GitHub Pages):** https://samvisual3d-collab.github.io/ai-engineering-lab/
+- **Автотести симуляційного рушія:** https://samvisual3d-collab.github.io/ai-engineering-lab/tests/test-runner.html
+
 ## Особливості
 
 - **100% автономний запуск:** працює без реєстрації, зовнішніх AI API, збирання персональних даних і без інсталяції Node.js/npm-залежностей.
